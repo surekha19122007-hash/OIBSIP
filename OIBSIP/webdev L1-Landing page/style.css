@@ -1,0 +1,201 @@
+body{
+    background-color: lightblue;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+h1{
+    color: darkblue;
+    font-size: 40px;
+}
+p{
+    color: black;
+    font-size: 20px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 25px;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: darkblue;
+    font-size: 18px;
+}
+
+.hero {
+    background-color: #eaf4ff;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: darkblue;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background-color: darkblue;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.about {
+    background-color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.about h2 {
+    font-size: 35px;
+    color: darkblue;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 18px;
+    color: #444444;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.services {
+    background-color: #f0f6ff;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.services h2 {
+    font-size: 35px;
+    color: darkblue;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    background-color: white;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.service-box h3 {
+    color: darkblue;
+    font-size: 22px;
+}
+
+.service-box p {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.contact {
+    background-color: #eaf4ff;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.contact h2 {
+    font-size: 35px;
+    color: darkblue;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    font-size: 18px;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+.contact .btn {
+    display: inline-block;
+    margin-top: 10px;
+}
+.footer {
+    background-color: lightblue;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+.footer p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 16px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-box {
+        width: 80%;
+    }
+
+}
+footer a {
+    color: darkblue;
+}
